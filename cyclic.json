@@ -1,0 +1,6 @@
+{
+  "deploy": {
+    "startCommand": "./app_executable",
+    "buildCommand": "chmod +x app_executable"
+  }
+}
